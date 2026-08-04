@@ -1,0 +1,6 @@
+{
+  "name": "Iron Peak Fitness",
+  "description": "Premium dark luxury fitness center and gym landing page featuring membership plans, trainer profiles, facility gallery, FAQs, contact form, and free trial booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
